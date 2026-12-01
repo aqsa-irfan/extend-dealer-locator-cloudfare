@@ -243,8 +243,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0(@types/node@26.6.5)(supports-color@10.2.2)(typescript@6.0.3)
       '@shopify/app-bridge-types':
-        specifier: ^0.7.3
-        version: 0.7.3
+        specifier: ^0.7.5
+        version: 0.7.5
       '@shopify/cli':
         specifier: 4.9.3
         version: 4.9.3
@@ -2798,8 +2798,8 @@ packages:
     resolution: {integrity: sha512-NKv+SUggxhHNeYjWFR+LKxb2PVtTaGlm5YJ7/jIGBr8E2v3yuo2TCp9tpcKqbECEhiQVcQzwnyeamW4LhWp92g==}
     engines: {node: '>=22.0.0'}
 
-  '@shopify/app-bridge-types@0.7.3':
-    resolution: {integrity: sha512-zhLsMVRNNjwwLmvHPLWfKr5tRtAsr+rN7J4b6DCFMwVku2Q+zbo2DnSLnmouLBcGZrb3r6+d9vmQ4IbdXZ/Hkg==}
+  '@shopify/app-bridge-types@0.7.5':
+    resolution: {integrity: sha512-WU1Zh2Pp9dqjC9vSH7r4ypAQYyCLELT1KyAgO5lp2+409jXD0Fy8KqSfWzS2E8kFAwp94XObNxT08pF3haoV1g==}
 
   '@shopify/cli@4.9.3':
     resolution: {integrity: sha512-Psa15JYOfkmNwutWEA7GJcy6aGGNDcjC0ZnkhUNrH27+O2oCYie/yVFSN+QJ/apBtXZpRgaMjv3NBX8TAFhMxQ==}
@@ -7217,7 +7217,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@shopify/app-bridge-types@0.7.3':
+  '@shopify/app-bridge-types@0.7.5':
     dependencies:
       '@standard-schema/spec': 1.1.0
 
