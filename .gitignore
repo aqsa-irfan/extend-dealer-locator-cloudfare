@@ -1,0 +1,47 @@
+node_modules
+.DS_Store
+
+/.cache
+/.react-router
+/build
+/app/build
+/public/build/
+/public/_dev
+/app/public/build
+# react-router.config.ts sets buildDirectory to 'dist' (to match @cloudflare/vite-plugin's
+# expected client+worker output layout) instead of the `/build` default above.
+/dist
+
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler
+
+/extensions/*/dist
+
+# Ignore shopify files created during app dev
+.shopify/*
+.shopify.lock
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Generated types
+/app/types/*
+.scratch/
+
+# Shopify app configurations
+shopify.app.*.toml
+!shopify.app.toml
+!shopify.app.staging.toml
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# wrangler's generated types
+worker-configuration.d.ts
