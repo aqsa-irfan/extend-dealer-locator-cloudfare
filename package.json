@@ -41,7 +41,7 @@
     "@shopify/shopify-app-session-storage-drizzle": "^6.0.1",
     "drizzle-orm": "^0.45.4",
     "featurebase-js": "^1.0.3",
-    "isbot": "^5.2.2",
+    "isbot": "^5.2.4",
     "jsonwebtoken": "^9.0.3",
     "posthog-js": "^1.438.22",
     "react": "^19.3.1",
