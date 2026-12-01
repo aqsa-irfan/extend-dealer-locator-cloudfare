@@ -240,8 +240,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
       '@shopify/api-codegen-preset':
-        specifier: ^3.0.0
-        version: 3.0.0(@types/node@26.6.5)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^3.0.1
+        version: 3.0.1(@types/node@26.6.5)(supports-color@10.2.2)(typescript@6.0.3)
       '@shopify/app-bridge-types':
         specifier: ^0.7.3
         version: 0.7.3
@@ -2794,8 +2794,8 @@ packages:
   '@shopify/admin-api-client@2.0.1':
     resolution: {integrity: sha512-s9Ysgq5we9QI5XYFkOxLX2Sj6F1I/S+f/PDC7WolaELzDhyjvFgR5d68JQDpgrGc8a8uvwzS/OuiXvybUU6sXw==}
 
-  '@shopify/api-codegen-preset@3.0.0':
-    resolution: {integrity: sha512-NKv+SUggxhHNeYjWFR+LKxb2PVtTaGlm5YJ7/jIGBr8E2v3yuo2TCp9tpcKqbECEhiQVcQzwnyeamW4LhWp92g==}
+  '@shopify/api-codegen-preset@3.0.1':
+    resolution: {integrity: sha512-LeSEEaD6b3RMvo3NLTzOeszvSGBJ+i54Ex2Ngv+4+fI0ldtSCfxXhRkr6nKDzT6k2AsmyOiMaoU8SGcHJFeAEw==}
     engines: {node: '>=22.0.0'}
 
   '@shopify/app-bridge-types@0.7.3':
@@ -7198,7 +7198,7 @@ snapshots:
     dependencies:
       '@shopify/graphql-client': 2.0.1
 
-  '@shopify/api-codegen-preset@3.0.0(@types/node@26.6.5)(supports-color@10.2.2)(typescript@6.0.3)':
+  '@shopify/api-codegen-preset@3.0.1(@types/node@26.6.5)(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@graphql-codegen/cli': 6.3.1(@parcel/watcher@2.6.0)(@types/node@26.6.5)(graphql@16.14.2)(supports-color@10.2.2)(typescript@6.0.3)
       '@graphql-codegen/introspection': 5.0.2(graphql@16.14.2)
