@@ -58,7 +58,7 @@
     "@commitlint/config-conventional": "^21.2.4",
     "@commitlint/cz-commitlint": "^21.2.4",
     "@shopify/admin-api-client": "^2.0.1",
-    "@shopify/api-codegen-preset": "^3.0.0",
+    "@shopify/api-codegen-preset": "^3.0.1",
     "@shopify/app-bridge-types": "^0.7.3",
     "@shopify/cli": "4.9.3",
     "@shopify/polaris-types": "^1.1.0",
